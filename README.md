@@ -73,6 +73,8 @@ The private Rust prototype has implemented the first three regions:
 - Recognizer
 - Binder
 
+The first major capability milestone is now complete. The prototype can register presence, register absence, distinguish simple inputs, and represent temporal order, meaning “A then B” is represented differently from “B then A.”
+
 The implemented system can currently exercise early substrate-level behaviors such as:
 
 - registering input presence
@@ -230,4 +232,3 @@ I am open to thoughtful conversations with researchers, engineers, and builders 
 - AI systems with explicit internal structure
 
 For now, this repository serves as a public window into the project while the core implementation remains private.# cognitive-substrate
-A brain-inspired AI research project exploring structured cognition, traceable internal activity, and one-shot learning without relying on LLMs as the core intelligence.
